@@ -1,0 +1,365 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Happy 25th Birthday Cadee!!!!</title>
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Quicksand:wght@400;600;700&family=Pacifico&display=swap');
+
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+
+  body {
+    background: #ffb7d5;
+    min-height: 100vh;
+    font-family: 'Quicksand', sans-serif;
+    overflow-x: hidden;
+    position: relative;
+  }
+
+  .bg-stars {
+    position: fixed; top: 0; left: 0; width: 100%; height: 100%;
+    pointer-events: none; z-index: 0;
+    background-image:
+      radial-gradient(circle, #fff9 2px, transparent 2px),
+      radial-gradient(circle, #ffcce4 3px, transparent 3px),
+      radial-gradient(circle, #fff5 1.5px, transparent 1.5px);
+    background-size: 80px 80px, 120px 120px, 50px 50px;
+    background-position: 10px 10px, 40px 40px, 25px 60px;
+    opacity: 0.6;
+  }
+
+  .page-wrap {
+    position: relative; z-index: 1;
+    max-width: 680px; margin: 0 auto;
+    padding: 2rem 1.5rem 3rem;
+  }
+
+  .title-area {
+    text-align: center;
+    margin-bottom: 2.5rem;
+  }
+
+  .title-area h1 {
+    font-family: 'Pacifico', cursive;
+    font-size: 2.4rem;
+    color: #c0375a;
+    text-shadow: 3px 3px 0 #ffd6e8, 5px 5px 0 #f9a8c9;
+    line-height: 1.3;
+    margin-bottom: 0.5rem;
+  }
+
+  .title-area p {
+    font-size: 1rem;
+    color: #a83458;
+    font-weight: 600;
+  }
+
+  .kirby-row {
+    display: flex;
+    justify-content: space-around;
+    align-items: flex-end;
+    margin-bottom: 2rem;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+  }
+
+  .k {
+    display: inline-block;
+    font-size: 2.4rem;
+    animation: kbounce 1.8s ease-in-out infinite;
+    filter: drop-shadow(0 4px 0 rgba(0,0,0,0.12));
+  }
+  .k:nth-child(2) { animation-delay: 0.3s; }
+  .k:nth-child(3) { animation-delay: 0.6s; }
+  .k:nth-child(4) { animation-delay: 0.9s; }
+  .k:nth-child(5) { animation-delay: 1.2s; }
+
+  @keyframes kbounce {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-10px); }
+  }
+
+  .poem-card {
+    background: rgba(255,255,255,0.65);
+    border-radius: 24px;
+    padding: 2rem 2rem 1.5rem;
+    border: 2.5px solid #f9a8c9;
+    box-shadow: 0 8px 32px rgba(192, 55, 90, 0.12);
+    position: relative;
+  }
+
+  .poem-card::before {
+    content: '';
+    position: absolute;
+    top: -2px; left: -2px; right: -2px; bottom: -2px;
+    border-radius: 26px;
+    background: linear-gradient(135deg, #ffd6e8 0%, #ffb7d5 50%, #ffd6e8 100%);
+    z-index: -1;
+  }
+
+  .poem-lines {
+    list-style: none;
+  }
+
+  .poem-line {
+    font-size: 1.05rem;
+    color: #7a1f3d;
+    line-height: 1.8;
+    padding: 0.15rem 0;
+    transition: opacity 0.25s ease;
+    display: block;
+  }
+
+  .poem-line.fade-out {
+    opacity: 0;
+  }
+
+  .poem-line.fade-in {
+    animation: fadeIn 0.5s ease forwards;
+  }
+
+  @keyframes fadeIn {
+    from { opacity: 0; transform: translateY(6px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+
+  .te-amo {
+    text-align: center;
+    margin-top: 1.2rem;
+    font-family: 'Pacifico', cursive;
+    font-size: 1.3rem;
+    color: #c0375a;
+    opacity: 0;
+    transition: opacity 0.8s ease;
+  }
+
+  .te-amo.show { opacity: 1; }
+
+  .reveal-hint {
+    text-align: center;
+    margin-top: 1.5rem;
+    font-size: 0.85rem;
+    color: #a83458;
+    font-weight: 600;
+    letter-spacing: 0.02em;
+    opacity: 0.75;
+    transition: opacity 0.4s;
+  }
+
+  .flip-btn-wrap {
+    text-align: center;
+    margin-top: 2.5rem;
+  }
+
+  .flip-btn {
+    background: #c0375a;
+    color: #fff;
+    border: none;
+    border-radius: 50px;
+    padding: 1rem 2.4rem;
+    font-family: 'Pacifico', cursive;
+    font-size: 1.1rem;
+    cursor: pointer;
+    box-shadow: 0 6px 0 #8c1f3a, 0 8px 20px rgba(192,55,90,0.3);
+    transition: transform 0.12s, box-shadow 0.12s;
+  }
+
+  .flip-btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 0 #8c1f3a, 0 12px 24px rgba(192,55,90,0.35);
+  }
+
+  .flip-btn:active {
+    transform: translateY(3px);
+    box-shadow: 0 3px 0 #8c1f3a, 0 4px 12px rgba(192,55,90,0.25);
+  }
+
+  .footer-kirbys {
+    display: flex;
+    justify-content: center;
+    gap: 1rem;
+    margin-top: 2rem;
+    font-size: 1.8rem;
+  }
+
+  .heart-float {
+    position: fixed;
+    pointer-events: none;
+    font-size: 1.4rem;
+    animation: floatUp 2.5s ease-out forwards;
+    z-index: 100;
+  }
+
+  @keyframes floatUp {
+    0% { opacity: 1; transform: translateY(0) scale(1); }
+    100% { opacity: 0; transform: translateY(-180px) scale(1.4); }
+  }
+</style>
+</head>
+<body>
+
+<div class="bg-stars"></div>
+
+<div class="page-wrap">
+  <div class="title-area">
+    <h1>Happy 25th Birthday Cadee!!!!</h1>
+    <p>Read carefully... then press the button below</p>
+  </div>
+
+  <div class="kirby-row">
+    <span class="k">🌸</span>
+    <span class="k">⭐</span>
+    <span class="k">🎂</span>
+    <span class="k">⭐</span>
+    <span class="k">🌸</span>
+  </div>
+
+  <div class="poem-card">
+    <ul class="poem-lines" id="poemLines"></ul>
+    <div class="te-amo" id="teAmo">Te Amo Mi Amor~</div>
+    <p class="reveal-hint" id="hint">↓ Scroll down and press the button when you're done reading</p>
+  </div>
+
+  <div class="flip-btn-wrap">
+    <button class="flip-btn" id="flipBtn" onclick="flipPoem()">now read it bottom to top!</button>
+  </div>
+
+  <div class="footer-kirbys">
+    <span style="font-size:2rem; animation: kbounce 1.8s ease-in-out infinite 0.2s; display:inline-block;">🌟</span>
+    <span style="font-size:2rem; animation: kbounce 1.8s ease-in-out infinite 0.5s; display:inline-block;">💖</span>
+    <span style="font-size:2rem; animation: kbounce 1.8s ease-in-out infinite 0.8s; display:inline-block;">🌟</span>
+  </div>
+</div>
+
+<script>
+  const originalLines = [
+    "Because of you,",
+    "There is no such thing as true love.",
+    "And I will never believe that",
+    "There is someone on this earth for me.",
+    "I would rather believe",
+    "people can be bought with money.",
+    "It is not true that",
+    "A big heart is important.",
+    "In fact,",
+    "Being kind doesn't matter at all",
+    "There is no way that",
+    "A girl like you would fall for me.",
+    "I know that",
+    "You would leave me for any random guy.",
+    "I will never think",
+    "I'm worth fighting for.",
+    "Even the blind can see",
+    "all time that will be wasted in the end",
+    "It would be delusional to believe",
+    "I would steel my heart to love you",
+    "Because no matter what",
+    "My insecurities will drown me",
+    "And nothing you say will allow me to accept that",
+    "You would put it all on the line for me",
+    "And with every day spent with you, I'm reminded",
+    "you're no different from the other girls",
+    "Only simple fools could be convinced",
+    "To make you the happiest girl in the world",
+    "Every day I remind myself",
+    "That I will be betrayed and broken",
+    "Nobody can convince me",
+    "I'm so lucky to have you in my life."
+  ];
+
+  const flippedLines = [
+    "I'm so lucky to have you in my life.",
+    "Nobody can convince me",
+    "That I will be betrayed and broken",
+    "Every day I remind myself",
+    "To make you the happiest girl in the world",
+    "Only simple fools could be convinced",
+    "you're no different from the other girls",
+    "And with every day spent with you, I'm reminded",
+    "You would put it all on the line for me",
+    "And nothing you say will allow me to accept that",
+    "My insecurities will drown me",
+    "Because no matter what",
+    "I would steel my heart to love you",
+    "It would be delusional to believe",
+    "all time that will be wasted in the end",
+    "Even the blind can see",
+    "I'm worth fighting for.",
+    "I will never think",
+    "You would leave me for any random guy.",
+    "I know that",
+    "A girl like you would fall for me.",
+    "There is no way that",
+    "Being kind doesn't matter at all",
+    "In fact,",
+    "A big heart is important.",
+    "It is not true that",
+    "people can be bought with money.",
+    "I would rather believe",
+    "There is someone on this earth for me.",
+    "And I will never believe that",
+    "There is no such thing as true love.",
+    "Because of you."
+  ];
+
+  let flipped = false;
+
+  function renderLines(lines, animate) {
+    const ul = document.getElementById('poemLines');
+    ul.innerHTML = '';
+    lines.forEach((text, i) => {
+      const li = document.createElement('li');
+      li.className = 'poem-line' + (animate ? ' fade-in' : '');
+      if (animate) li.style.animationDelay = (i * 45) + 'ms';
+      li.textContent = text;
+      ul.appendChild(li);
+    });
+  }
+
+  renderLines(originalLines, false);
+
+  function flipPoem() {
+    const btn = document.getElementById('flipBtn');
+    const hint = document.getElementById('hint');
+    const teAmo = document.getElementById('teAmo');
+    const ul = document.getElementById('poemLines');
+
+    const allLines = ul.querySelectorAll('.poem-line');
+    allLines.forEach(l => l.classList.add('fade-out'));
+
+    setTimeout(() => {
+      if (!flipped) {
+        renderLines(flippedLines, true);
+        btn.textContent = 'flip back!';
+        hint.style.opacity = '0';
+        setTimeout(() => teAmo.classList.add('show'), flippedLines.length * 45 + 300);
+        spawnHearts();
+        flipped = true;
+      } else {
+        renderLines(originalLines, true);
+        btn.textContent = 'now read it bottom to top!';
+        hint.style.opacity = '0.75';
+        teAmo.classList.remove('show');
+        flipped = false;
+      }
+    }, 280);
+  }
+
+  function spawnHearts() {
+    const emojis = ['💖','💝','🌸','⭐','💕','✨','🎀'];
+    for (let i = 0; i < 16; i++) {
+      setTimeout(() => {
+        const el = document.createElement('div');
+        el.className = 'heart-float';
+        el.textContent = emojis[Math.floor(Math.random() * emojis.length)];
+        el.style.left = Math.random() * 90 + 5 + 'vw';
+        el.style.top = Math.random() * 60 + 20 + 'vh';
+        document.body.appendChild(el);
+        setTimeout(() => el.remove(), 2600);
+      }, i * 100);
+    }
+  }
+</script>
+</body>
+</html>
